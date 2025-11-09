@@ -1,0 +1,447 @@
+
+/* General Table Formatting */
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background: #ffffff;
+}
+.navbar{ 
+  background: radial-gradient(circle, navy, black); 
+  padding: 10px;
+  height: 60px; 
+  text-align: center; 
+  line-height: 60px;;
+  display: flex;
+  justify-content: space-evenly;
+  gap: 10px;
+}
+/* Navbar & Dropdown  */
+.navbar .btn {
+    color: white;
+    text-decoration: none;
+    padding: 10px 15px;
+    display: inline-block;
+}
+
+.rel {
+    position: relative;
+}
+.abs {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background-color: rgb(247, 247, 234);
+    padding: 10px;
+    min-width: 150px; 
+    border-radius: 20px;  
+}
+.abs a {
+    display: block;
+    color: black;
+    text-decoration: none;
+    padding: 5px 0;
+     border-radius: 20px solid  lightgrey;
+}
+
+.rel:hover .abs {
+    display: block;
+}
+
+
+
+a {
+  text-decoration: none;       /* remove default underline */
+   color: black;                /*normal color */
+   position: relative;          /*needed for the line positioning */
+ } 
+
+/* when user clicks or hovers */
+a:hover::after,
+a:active::after {
+  content: "";                 /* create a pseudo-element */
+  position: absolute;
+  left: 0;
+  bottom: -1px;                /* position slightly below text */
+  width: 100%;
+  height: 2px;                 /* thickness of line */
+  background-color: #ff6600;    /* color of line */
+}
+
+ /* faculty */
+ ol,ul li {
+  border: 1px solid navy;
+  border-radius: 10px;
+  padding: 20px 25px;
+  margin-bottom: 25px;
+  box-shadow: 0 4px 10px gray;
+  list-style: none;
+  cursor: pointer;
+  transition: all 0.5s ease;
+}
+
+ul li:hover {
+  transform: scale(1.02);
+  background-color: lightgrey;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.3);
+
+
+}
+/* departments */
+ol li {
+  border: 1px solid navy;
+  border-radius: 10px;
+  padding: 20px 25px;
+  margin-bottom: 25px;
+  box-shadow: 0 4px 10px rgb(243, 241, 241);
+  list-style: none;
+  cursor: pointer;
+  transition: all 0.5s ease;
+}
+
+ol li:hover {
+  transform: scale(1.02);
+  background-color: rgb(236, 234, 234);
+  box-shadow: 0 6px 15px rgba(0,0,0,0.3);
+ 
+
+ }
+
+
+/* Header Section */
+.header {
+  text-align: center;
+  background-color: white;
+  padding: 20px;
+  color: navy;
+  font-size: 28px;
+  text-shadow: 1px 1px 4px lightgray;
+ 
+}
+
+.logo-left {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  box-shadow: 5px 5px 15px rgba(0, 0, 0, 0.3);
+  margin-right: 15px;
+}
+
+.logo-right {
+  width: 150px;
+  height: 100px;
+  border-radius: 10px;
+  box-shadow: 3px 3px 10px rgba(0, 0, 0, 0.2);
+  margin-left: 15px;
+}
+
+/* Main Content */
+.content {
+  background-color: white;
+  color: black;
+  padding: 30px;
+  font-size: 17px;
+  line-height: 1.6;
+  text-align: justify;
+  
+}
+.department li{
+    border: 1px solid navy;
+    border-radius: 10px;
+    padding: 20px 25px;
+    margin-bottom: 25px;
+    box-shadow: 0 4px 10px;
+       
+}
+ 
+ .department li {
+  transition: all 0.5s ease;
+}
+
+.department li:hover {
+  background-color:white;
+  transform: scale(1.05);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+ 
+}
+
+
+.department ol{
+    list-style-type: none;
+    
+
+}
+.content p{
+    font-size: 16px;
+    line-height: 1.6;
+    color: black;
+    text-align: justify ;
+}
+
+
+.content h2 {
+  text-align: center;
+  color: navy;
+  text-shadow: 2px 2px 5px lightblue;
+}
+#IT,#SW,#TEL,#EL{
+    background-color: lightgrey;
+    border-radius: 10px;
+    box-shadow: 20px;
+    display: inline-block;
+
+}
+
+.content li{
+    border: 1px solid navy;
+    border-radius: 10px;
+    padding: 20px 25px;
+    margin-bottom: 25px;
+    box-shadow: 0 4px 10px;
+    list-style-type: none;
+                                                                                                    
+    
+}
+
+.first-letter {
+  font-size: 30px;
+  font-weight: bold;
+  color: #002b5b;
+}
+
+
+
+.main-img {
+  display: block;
+  margin: 30px auto;
+  width: 450px;
+  height: 320px;
+  border-radius: 20px;
+  box-shadow: 8px 8px 25px rgba(0, 0, 0, 0.5);
+  transition: all 0.8s ease; /*  transition added */
+}
+
+.main-img:hover {
+  transform: scale(1.05); /* zoom effect */
+  box-shadow: 12px 12px 30px rgba(0, 0, 0, 0.6); /*  deeper shadow */
+  border-radius: 30px; /* smooth round corners */
+}
+
+
+
+
+.course-links {
+  background-color: white;
+  text-align: center;
+  padding: 30px;
+ 
+}
+
+
+
+.course-links ul {
+  list-style-type: none;
+  padding: 0;
+ 
+}
+
+
+
+
+.course-links li:nth-last-child(even) {
+
+display: inline;
+   
+   
+}
+
+.course-links a {
+  text-decoration: none;
+  color: #0056b3;
+  font-size: 18px;
+  font-weight: bold;
+  
+
+
+}
+
+.course-links a:hover {
+
+
+  color: #ff6600;
+}
+
+
+
+.content1 tr:nth-child(even) {
+  background-color: rgb(167, 165, 165);
+}
+
+
+
+
+/* Footer */
+.footer {
+  background: radial-gradient(circle, navy, black);
+  color: white;
+  text-align: center;
+  padding: 15px;
+}
+
+.footer-logo {
+  width: 80px;
+  height: 60px;
+  border-radius: 10px;
+  box-shadow: 20px;
+  margin-left: 10px;
+}
+
+
+#border{
+    border: none;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    width: 80%;
+   
+    
+  
+}
+
+/* --- RESPONSIVE DESIGN FOR SMALL SCREENS (e.g., Mobile) --- */
+@media (max-width: 768px) {
+
+    /* Header Adjustments */
+    .header h1 {
+        font-size: 20px; /* Reduce header text size */
+        display: flex; /* Use flexbox to align content */
+        flex-direction: column; /* Stack logo and title vertically */
+        align-items: center;
+        text-align: center;
+        padding: 10px 0;
+    }
+
+    .logo-left, .logo-right {
+        width: 80px; /* Smaller logos */
+        height: 80px;
+        margin: 5px 0; /* Add vertical margin */
+    }
+
+    /* Navbar Adjustments */
+    .navbar {
+        flex-direction: column; /* Stack navigation links vertically */
+        height: auto; /* Allow height to expand */
+        padding: 5px;
+        gap: 0; /* Remove gap */
+    }
+
+    .navbar .btn {
+        width: 100%; /* Make buttons full width */
+        text-align: center;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.1); /* Separator */
+    }
+    
+    /* Dropdown Adjustments */
+    .rel {
+        width: 100%;
+    }
+
+    .abs {
+        position: static; /* Change dropdown to flow in the document */
+        width: 100%; /* Full width */
+        border-radius: 0;
+        padding: 0;
+        background-color: #eee; /* Lighter background for dropdown items */
+    }
+
+    .abs a {
+        padding: 10px 20px;
+        border-radius: 0;
+        border-bottom: 1px solid lightgray;
+    }
+
+    /* Content Adjustments */
+    .content, .content1 {
+        padding: 15px; /* Reduce padding */
+        width: 95%; /* Use almost full width */
+        margin: 20px auto;
+        box-shadow: none !important; /* Optional: remove box shadow for cleaner look on mobile */
+    }
+
+    .main-img {
+        width: 90%; /* Make image responsive */
+        height: auto;
+        margin: 20px auto;
+    }
+
+    /* List Item Adjustments (Faculty & Library Info) */
+    ul li, ol li {
+        padding: 15px; /* Reduce padding */
+        margin-bottom: 15px;
+    }
+    
+    /* Table Adjustments (Crucial for mobile viewing) */
+    .content1 table {
+        display: block; /* Allows table to scroll horizontally */
+        overflow-x: auto; /* Enables horizontal scrolling */
+        white-space: nowrap; /* Prevents wrapping of table content */
+        width: 100%;
+    }
+
+    .content1 table, .content1 tr, .content1 td, .content1 th {
+        /* Reset table styles if needed for responsiveness */
+    }
+
+    .content1 table#border {
+        width: 100%; /* Make sure container is full width */
+        border: 1px solid #ccc; /* Add a border to the scrollable table */
+    }
+
+    /* Footer Adjustments */
+    .footer {
+        padding: 10px;
+        font-size: 12px;
+    }
+    .footer-logo {
+        width: 60px;
+        height: 45px;
+    }
+}
+
+/* Optional: Additional small screen adjustments for tables */
+@media (max-width: 480px) {
+    /* For smaller phones, ensure text in content is readable */
+    .content p, .content1 p, .content1 td {
+        font-size: 14px;
+    }
+    
+    /* Further scaling down of heading */
+    .header h1 {
+        font-size: 16px; 
+    }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
